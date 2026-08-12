@@ -37,9 +37,7 @@ public class Main {
 
             switch (choice) {
 
-                // =========================
-                // ADD EMPLOYEE
-                // =========================
+
                 case 1:
 
                     try {
@@ -107,17 +105,13 @@ public class Main {
 
                     break;
 
-                // =========================
-                // SHOW ALL
-                // =========================
+
                 case 2:
 
                     service.showAll();
                     break;
 
-                // =========================
-                // FIND EMPLOYEE
-                // =========================
+
                 case 3:
 
                     try {
@@ -339,10 +333,6 @@ public class Main {
                     }
 
                     break;
-                // =========================
-                // EXIT
-                // =========================
-                case 7:
 
                     System.out.println("Thank you for using Employee Management System.");
 
